@@ -13,7 +13,7 @@
 
 ## 🔐 Open Source Contributions — [bytedance/deer-flow](https://github.com/bytedance/deer-flow)
 <!--START_SECTION:contributions-->
-<!-- Auto-generated on 2026-12-31 by .github/workflows/update-contributions.yml -->
+<!-- Auto-generated on 2027-01-01 by .github/workflows/update-contributions.yml -->
 <!-- Total merged PRs: 10 -->
 
 ### 已合并的 Pull Requests
